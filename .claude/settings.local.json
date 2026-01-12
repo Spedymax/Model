@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(mvn compile:*)",
+      "Bash(dir \"C:\\\\Users\\\\Spedy\\\\unik\\\\sem7\\\\Model\\\\lab3\\\\PetriObjModelPaint\" /s /b)"
+    ]
+  }
+}
